@@ -1,0 +1,79 @@
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-107-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+5951;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-112-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+5348, U+9ED8;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-114-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+591C;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-115-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+4F4F, U+7B54;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-116-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+4EC0, U+5417;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-117-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+4E48, U+7B2C, U+89C1, U+8BB0, U+9009, U+91CD, U+FF1F;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-118-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+4E86, U+4F1A, U+4F60, U+4FE1, U+5982, U+6211, U+6765, U+679C, U+6B21, U+8FD8, U+95EE;
+}
+
+@font-face {
+  font-family: 'After Hours Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url(../public/fonts/noto-serif-sc-119-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+4E00, U+FF0C;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('../public/fonts/manrope-latin-wght-normal.woff2') format('woff2');
+}

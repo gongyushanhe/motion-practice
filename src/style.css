@@ -1,0 +1,231 @@
+.stage {
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(158deg, #210812 0%, #3e0d1c 33%, #6d1829 68%, #330911 100%);
+  font-family: Manrope, sans-serif;
+}
+
+.light {
+  position: absolute;
+  inset: -120px;
+  background:
+    radial-gradient(50% 42% at 60% 69%, #db796bbf, #a63e48a8 46%, transparent 100%),
+    radial-gradient(44% 37% at 19% 33%, #a63c5278, transparent 100%),
+    radial-gradient(60% 31% at 82% 93%, #ae45585d, transparent 100%);
+}
+
+.vignette {
+  background: radial-gradient(ellipse at 51% 53%, transparent 34%, #1801081f 67%, #13010974 100%);
+}
+
+.float-anchor {
+  position: absolute;
+  border-radius: 14% / 12%;
+  overflow: hidden;
+  box-shadow: 0 16px 36px #1b000b8c;
+}
+
+.float-front {
+  background: linear-gradient(135deg, #eebdaf, #c08279 47%, #670e26 150%);
+  border: 2px solid #fbcbbb90;
+}
+
+.float-front::after {
+  content: "";
+  position: absolute;
+  inset: 14%;
+  background: linear-gradient(#683042 0 0) 45% 45% / 72% 7%,
+    linear-gradient(#683042 0 0) 40% 57% / 53% 6%;
+  background-repeat: no-repeat;
+  opacity: 0.82;
+}
+
+.float-back {
+  border: 2px solid #dc918487;
+  background: repeating-linear-gradient(45deg, transparent 0 15px, #fba68b21 16px 17px),
+    radial-gradient(ellipse at 40% 34%, #ac4555, #6b2036 54%, #3d0a1f);
+}
+
+.float-back::before, .float-back::after {
+  content: "";
+  position: absolute;
+  border: 2px solid #f0a78f8c;
+  inset: 8%;
+  border-radius: 12%;
+}
+
+.float-back::after { inset: 22%; border-radius: 50%; }
+
+.masthead {
+  position: absolute;
+  top: 216px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #f4ddd0;
+  text-shadow: 0 2px 22px #2e0717a3;
+}
+
+.masthead-english {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  font-size: 20px;
+  font-weight: 680;
+  letter-spacing: 0.32em;
+  color: #f2c1ab;
+}
+
+.masthead-english i, .deck-mark i {
+  display: block;
+  width: 52px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.masthead-title {
+  margin-top: 13px;
+  font: 620 63px/1.4 "After Hours Serif", "Songti SC", SimSun, serif;
+  letter-spacing: 0.17em;
+  padding-left: 0.17em;
+}
+
+.hero-card {
+  position: absolute;
+  width: 680px;
+  height: 795px;
+  perspective: 1500px;
+  pointer-events: none;
+}
+
+.card-mesh {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 45px;
+  backface-visibility: hidden;
+  box-shadow: 0 32px 60px #22000c59, 0 7px 20px #28041132;
+}
+
+.card-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(108deg, transparent 32%, #fff6e6 54%, transparent 77%) 0 0 / 100% 100%,
+    url("../public/grain.png") repeat;
+  mix-blend-mode: soft-light;
+  opacity: calc(0.2 + var(--sheen));
+}
+
+.paper-front {
+  transform: translateZ(1px);
+  color: #63162a;
+  background: radial-gradient(105% 100% at 18% 5%, #fff5e5, transparent 73%),
+    linear-gradient(149deg, #eee0ce, #f3e6d4 45%, #d6a99f 120%);
+  border: 1px solid #f8e5d0;
+}
+
+.paper-front::before, .paper-back::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset -95px -28px 108px rgba(62, 8, 22, var(--ink-shade));
+  z-index: 1;
+  pointer-events: none;
+}
+
+.paper-border {
+  position: absolute;
+  inset: 26px;
+  border: 1.5px solid #9b455c50;
+  border-radius: 26px;
+}
+
+.paper-top, .paper-bottom {
+  position: absolute;
+  left: 60px;
+  right: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #824257;
+}
+
+.paper-top {
+  top: 70px;
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: 0.22em;
+}
+
+.paper-bottom {
+  bottom: 67px;
+  font: 680 23px/1 "After Hours Serif", "Songti SC", SimSun, serif;
+  letter-spacing: 0.18em;
+}
+
+.paper-number {
+  font: 750 22px/1 Manrope, sans-serif;
+  letter-spacing: 0.14em;
+}
+
+.paper-question {
+  position: absolute;
+  inset: 180px 58px 185px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  font: 800 73px/1.42 "After Hours Serif", "Songti SC", SimSun, serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.paper-back {
+  transform: rotateY(180deg) translateZ(1px);
+  background: radial-gradient(ellipse at 31% 26%, #a24350, #6c2234 52%, #4b0b25 100%);
+  border: 1px solid #bb6c72;
+}
+
+.back-art { width: 100%; height: 100%; }
+
+.back-wordmark {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 563px;
+  color: #f4c3a3;
+  text-align: center;
+  font: 600 31px/1.4 "After Hours Serif", "Songti SC", SimSun, serif;
+  letter-spacing: 0.21em;
+  padding-left: 0.21em;
+}
+
+.deck-mark {
+  position: absolute;
+  top: 1580px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  color: #f1cab1;
+}
+
+.film-grain {
+  background: url("../public/grain.png") repeat;
+  mix-blend-mode: soft-light;
+  opacity: 0.16;
+  pointer-events: none;
+}
